@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+
+section {
+  margin: 40px 60px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* font-family: "Montserrat", sans-serif; */
+}
+
+.btn-design {
+  background-color: #1e6465;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  font-family: "Montserrat";
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.btn-design:hover {
+  background-color: #000;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+
+.black-lay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.486);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card-top {
+  min-height: 60%;
+}
+.card {
+  min-height: auto;
+  box-shadow:
+    rgba(0, 0, 0, 0.16) 0px 3px 6px,
+    rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  padding: 10px;
+}
+
+.card-top {
+  min-height: 150px;
+}
+
+.bg-banner{
+  .banner-sec{
+    background-image: url('https://images.unsplash.com/photo-1532012197267-da84d127e765?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Ym9va3xlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 460px;
+      /* opacity: 50; */
+}
+}
+
+.profilePicholder {
+  position: relative;
+}
+.profilePic {
+   position: absolute;
+    border: white solid 2px ;
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    margin-top: -55px;
+    margin-left: 60px;
+}
+.profilePic img{
+    margin-left: 8px;
+    margin-top: 8px;
+}
